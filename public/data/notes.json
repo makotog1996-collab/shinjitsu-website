@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T19:16:35.651234+00:00",
+  "checkedAt": "2026-11-30T19:27:52.317333+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIを使い倒す人",
-      "fetchedAt": "2026-11-29T19:16:35.651234+00:00",
+      "fetchedAt": "2026-11-30T19:27:52.317333+00:00",
       "articles": [
+        {
+          "title": "ChatGPTの回答をそのまま信じる人と、仕事で使いこなせる人の違い。AI時代に身につけたい5つの判断力",
+          "url": "https://note.com/crisp_auk8183/n/nd813f87b0438",
+          "publishedAt": "2026-11-30T05:37:45+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/342720963/rectangle_large_type_2_86b3ff915360c1c87798ec869aa4397f.jpg?width=800",
+          "summary": "AIが発達すればするほど、人間は考える必要がなくなるのでしょうか。 私は、むしろ反対だと思います。 文章を書くことも、情報を集めることも、企画を考えることも、AIによって簡単になりました。 しかし、簡単に答えが手に入るようになったからこそ、その答えが正しいのか、自分に必要なのか、実際に使えるのかを判断する能力が重要になっています。 AIを使う能力と、AIに使…"
+        },
         {
           "title": "AIに課金しているのに、使いこなせていない人へ",
           "url": "https://note.com/crisp_auk8183/n/n7cbef5b82520",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-14T03:49:02+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/335920808/rectangle_large_type_2_ffd06b3fed8b8d3943894df3ec5ac652.jpg?width=800",
           "summary": "「AIで動画を作ってみたい。でも、高い料金が必要なんじゃない？」 そんなことを考えている人に、ぜひ知ってほしいサービスがあります。 今回紹介するのは、Googleが提供するAI動画制作ツール「Google Flow（グーグル・フロー）」です。 実際に私も使ってみました。 完成の冒頭の画像↓ 続きをみる"
-        },
-        {
-          "title": "【初心者向け完全解説】HeyGenとは？顔出しなしでAI人物が話す動画を作る方法・料金・注意点",
-          "url": "https://note.com/crisp_auk8183/n/n076475719281",
-          "publishedAt": "2026-11-14T03:43:45+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/335919611/rectangle_large_type_2_094cc248f27e55c792507bd6fc8ec49a.jpg?width=800",
-          "summary": "「自分で撮影しなくても、人が自然に話す動画を作れたら？」 以前なら、撮影機材を用意して、出演者を探して、音声を録音して、編集する必要がありました。 ところが今は、AIで人物に話してもらう動画を作れる時代です。 今回紹介するのは、HeyGen（ヘイジェン）というAI動画制作サービス。 文章を入力するだけでAI人物が話す動画を作ったり、写真の人物を動かしたり、日…"
         }
       ],
       "status": "ok"
@@ -188,8 +188,15 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-11-29T19:16:35.651234+00:00",
+      "fetchedAt": "2026-11-30T19:27:52.317333+00:00",
       "articles": [
+        {
+          "title": "大人数になると急に話せなくなるのはなぜ？人前でも自然に話せる人が意識している会話の心理学",
+          "url": "https://note.com/rosy_snake7477/n/n9c162beedc1e",
+          "publishedAt": "2026-11-30T06:14:17+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/342733843/rectangle_large_type_2_48bd2c70774f553caaa33c1d1f1ab2a7.jpg?width=800",
+          "summary": "一対一なら普通に話せるのに、人数が増えると急に話せなくなる。 友人と話しているときは自然に笑えるのに、職場でみんなの前に立つと緊張してしまう。 何か面白いことを言いたいと思うほど、言葉が出てこなくなる。 こうした経験を持っている人は少なくないと思います。 人前で話す能力は、単純に性格が明るいかどうかだけで決まるものではありません。 自分の意識をどこに向けてい…"
+        },
         {
           "title": "なぜか好かれる人は、正しさよりも理解を優先する",
           "url": "https://note.com/rosy_snake7477/n/n8d5819543c4c",
@@ -357,13 +364,6 @@
           "publishedAt": "2026-11-09T14:13:37+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/334239182/rectangle_large_type_2_fb2760d7ba9db7eaf92aeea7285e715e.jpg?width=800",
           "summary": "世の中って、結局お金なのかな。 最近、そんなことを考える。 お金があれば選択肢は増えるし、できることも増える。 でも、ただ一生懸命働けばお金が増えるかというと、そう単純でもない。 同じ1時間働いていても、1,000円を稼ぐ人もいれば、1万円以上を稼ぐ人もいる。 この違いは何なのか。 その答えを考えるうえで知っておきたいのが、「需要と供給」という仕組みだ。 ー…"
-        },
-        {
-          "title": "なぜ人は先延ばししてしまうのか？心理学でわかる5つの原因と対策",
-          "url": "https://note.com/rosy_snake7477/n/nc169995a492a",
-          "publishedAt": "2026-11-08T13:46:06+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/333818638/rectangle_large_type_2_85b82fec00a6cea27d8a666c1e1666fe.jpg?width=800",
-          "summary": "「明日から本気を出そう」 「今日は疲れたから、また今度」 「時間ができたら始めよう」 こんな経験、ありませんか？ やらなければいけないと分かっているのに、なぜか行動できない。 実は、先延ばしは単純に意志が弱いから起こるわけではありません。 心理学では、先延ばしには感情の調整や目先の報酬、失敗への不安などが関係すると考えられています。 今回は、先延ばしが起こる…"
         }
       ],
       "status": "ok"
@@ -371,8 +371,15 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-11-29T19:16:35.651234+00:00",
+      "fetchedAt": "2026-11-30T19:27:52.317333+00:00",
       "articles": [
+        {
+          "title": "仕事が終わると何もできない人へ。疲れていても自分磨きを続けるための「行動の摩擦」の減らし方",
+          "url": "https://note.com/brave_violet386/n/nb24933674f7b",
+          "publishedAt": "2026-11-30T06:15:02+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/342734102/rectangle_large_type_2_dda76874b6550c626e3516192d1c088e.jpg?width=800",
+          "summary": "朝はやる気がある。 今日は仕事が終わったら筋トレをしよう。 勉強もしよう。 将来のために新しいことにも挑戦しよう。 しかし、帰宅した頃には疲れ切っていて、スマートフォンを見ながら一日が終わってしまう。 そして翌朝、昨日できなかったことを後悔する。 こうした生活を変えたいと思ったとき、意志の強さだけに頼ってしまう人は多いのではないでしょうか。 しかし、行動を継…"
+        },
         {
           "title": "自信は、誰も見ていないところで作られる",
           "url": "https://note.com/brave_violet386/n/nf904253ed7b5",
@@ -540,13 +547,6 @@
           "publishedAt": "2026-11-13T10:08:11+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/335655414/rectangle_large_type_2_2181107a52445bb0dd2600311c90fbe4.jpg?width=800",
           "summary": "「肌をきれいにしたいけど、何を買えばいいか分からない」 洗顔料、化粧水、美容液、乳液、クリーム。 調べれば調べるほど商品が出てきて、結局何も始められない。 そんな経験はありませんか？ でも、最初からたくさんの化粧品をそろえる必要はありません。 大切なのは、肌に合った基本のケアを続けることです。 ーーーー ■ 2026年、男性のスキンケアへの関心が高まっている…"
-        },
-        {
-          "title": "顔を変える前に眉毛を整える。男の第一印象を変える5つのコツ",
-          "url": "https://note.com/brave_violet386/n/nc0ffa6898817",
-          "publishedAt": "2026-11-13T09:51:06+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/335649438/rectangle_large_type_2_a7d2b04373ddf048fc7727469d21a4ea.jpg?width=800",
-          "summary": "「髪型を変えても、なんだか垢抜けない」 「清潔感を出したいけど、何から始めればいいか分からない」 そんな男性に、最初に見直してほしいのが眉毛です。 眉毛は小さなパーツですが、目元の印象を左右します。 しかも、高価な美容用品をそろえなくても、今ある眉毛を少し整えるところから始められます。 ーーーー ■ 男性美容は「盛る」より「自然に整える」 2026年に公開さ…"
         }
       ],
       "status": "ok"
@@ -554,8 +554,15 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-11-29T19:16:35.651234+00:00",
+      "fetchedAt": "2026-11-30T19:27:52.317333+00:00",
       "articles": [
+        {
+          "title": "12月になる前に確認したい7つのお金。年末に慌てない人がやっている家計の棚卸し",
+          "url": "https://note.com/shinjitsu_saigen/n/n20c33e10d1c2",
+          "publishedAt": "2026-11-30T06:15:47+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/342734356/rectangle_large_type_2_548cc7d67d6e57dedd2ceb0bb065df7a.jpg?width=800",
+          "summary": "明日から12月です。 年末年始は、普段の生活とは違う支出が増えやすい時期です。 忘年会、旅行、帰省、プレゼント、年末の買い物。 一つひとつの支出はそれほど大きくなくても、重なると想像以上の金額になることがあります。 さらに、年間契約のサービスや税金、保険など、普段は意識していないお金もあります。 今回は、年末を迎える前に確認しておきたい七つのお金について紹介…"
+        },
         {
           "title": "節約するなら、我慢よりも固定費を見直そう",
           "url": "https://note.com/shinjitsu_saigen/n/n825720b2bdff",
@@ -723,13 +730,6 @@
           "publishedAt": "2026-11-15T05:57:58+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/336378418/rectangle_large_type_2_13231594a82a5dcc9e195938a239e734.jpg?width=800",
           "summary": "「毎月ちゃんと貯金しているのに、生活が楽にならない」 「物価が上がっているから投資を始めたい」 「でも、損をするのは怖い」 そんな悩みを感じていませんか？ 実は、お金を増やすことを考える前に知っておきたいことがあります。 それが「貯金するお金」と「投資するお金」を分ける考え方です。 ■ ① 貯金が減らなくても、買えるものは減る？ 総務省統計局によると、202…"
-        },
-        {
-          "title": "年金を払えない人へ。「未納」と「免除」は同じではありません。将来を守るために知っておきたい制度",
-          "url": "https://note.com/shinjitsu_saigen/n/n7fdcb54e3956",
-          "publishedAt": "2026-11-15T05:57:09+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/336378015/rectangle_large_type_2_21dcbf4040c36166494445ee4cc1a30e.jpg?width=800",
-          "summary": "「国民年金の支払いが苦しい」 「収入が減ったから、今月は払えそうにない」 そんなとき、支払いを後回しにしていませんか？ 実は、国民年金には、経済的に納付が難しい人のための制度があります。 それが「保険料免除制度」と「納付猶予制度」です。 そして、知っておきたいのは、この制度が老後の年金だけに関係するわけではないということです。 ■ ① 年金は老後のためだけの…"
         }
       ],
       "status": "ok"
