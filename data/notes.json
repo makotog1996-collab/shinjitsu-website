@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T20:19:52.036976+00:00",
+  "checkedAt": "2026-12-04T19:29:17.821524+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIを使い倒す人",
-      "fetchedAt": "2026-12-03T20:19:52.036976+00:00",
+      "fetchedAt": "2026-12-04T19:29:17.821524+00:00",
       "articles": [
+        {
+          "title": "「何が分からないか分からない」を、先輩に聞ける一文にするChatGPTの使い方",
+          "url": "https://note.com/crisp_auk8183/n/nda929fd0e009",
+          "publishedAt": "2026-12-03T22:15:02+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/344422959/rectangle_large_type_2_efeb4c396318d643d69c64d7e1d87db2.jpg?width=800",
+          "summary": "先輩が「何か聞きたいことある？」と声をかけてくれた。聞きたいことは山ほどあるのに、その場では「大丈夫です」と答えてしまう。あとで同じところで詰まって、「さっき聞けばよかった」と思う。 僕が今、営業で悩んでいるのは、電話が担当者につながった直後です。受付から取り次いでもらえても、用件を伝えるとすぐに断られる。「営業がうまくいきません」と言うことはできる。でも、…"
+        },
         {
           "title": "【ChatGPT最新機能】Dots完全解説。ついにAIが自分から働く時代へ",
           "url": "https://note.com/crisp_auk8183/n/naf3370d44d62",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-14T04:10:22+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/335928711/rectangle_large_type_2_10b6b6905df44f0a8d12df613113fcbb.jpg?width=800",
           "summary": "最近、ChatGPTにさまざまなプラグインを追加してみました。 プラグインを使うと、ChatGPTだけではできなかった操作や、外部サービスとの連携ができるようになります。 例えば、メール、ファイル、デザイン、動画制作、スケジュール管理などです。 非常に便利ですが、使ってみる中で気になったことがあります。 それが「権限」と「料金」です。 今回は、初心者が最低限…"
-        },
-        {
-          "title": "ChatGPTは質問するだけじゃない。毎朝のニュースも日記も自動化できる便利な機能",
-          "url": "https://note.com/crisp_auk8183/n/nc2a0d0f5bbbf",
-          "publishedAt": "2026-11-14T04:10:05+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/335928642/rectangle_large_type_2_2818de077d392336a4fc5f8d6fc3d798.jpg?width=800",
-          "summary": "ChatGPTを使っている人の多くは、何か知りたいことがあるときにアプリを開いていると思います。 しかし、ChatGPTにはこちらから毎回質問しなくても、設定したスケジュールに沿って動いてくれる機能があります。 それが「スケジュールされたタスク」です。 私も最近、この機能を活用して毎日の情報収集や習慣管理を整理しています。 今回は、その使い方を紹介します。 …"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-03T20:19:52.036976+00:00",
+      "fetchedAt": "2026-12-04T19:29:17.821524+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-03T20:19:52.036976+00:00",
+      "fetchedAt": "2026-12-04T19:29:17.821524+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-03T20:19:52.036976+00:00",
+      "fetchedAt": "2026-12-04T19:29:17.821524+00:00",
       "articles": [
         {
           "title": "【2026年版】個人事業主は国民健康保険料を安くできる？知らないと損する軽減・減免制度",
