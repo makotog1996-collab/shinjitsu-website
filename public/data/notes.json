@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T19:17:03.374824+00:00",
+  "checkedAt": "2026-12-07T19:48:31.788646+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIを使い倒す人",
-      "fetchedAt": "2026-12-06T19:17:03.374824+00:00",
+      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
       "articles": [
+        {
+          "title": "ChatGPTは「質問の仕方」を変えるだけでもっと便利になる",
+          "url": "https://note.com/crisp_auk8183/n/n7060dcaaaf87",
+          "publishedAt": "2026-12-06T22:16:43+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/345877272/rectangle_large_type_2_2893b63642f602d259f80d0e8dfc012e.jpg?width=800",
+          "summary": "ChatGPTを使っているけれど、思ったような回答が返ってこない。 そんな経験はありませんか？ 実は、AIへの伝え方を少し変えるだけで、回答の質は大きく変わります。 今回は、誰でも今日から使える3つのコツを紹介します。 ① 自分の状況を伝える 例えば、 「副業を教えて」 と質問するよりも、 「平日は会社員として働いています。夜の1時間でできる、初期費用0円の…"
+        },
         {
           "title": "ChatGPTを使い倒した結果、AIはもう検索ツールではなくなった。僕のリアルなAI活用術",
           "url": "https://note.com/crisp_auk8183/n/n12608d3afcf0",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-15T22:01:48+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/336656508/rectangle_large_type_2_cb61ff1b677fe8d150bcb96b98c444bc.jpg?width=800",
           "summary": "「YouTubeの動画を文字にしたい」 「海外の動画を日本語で理解したい」 「長い動画を見て勉強したいけれど、時間が足りない」 こんな悩みを抱えていませんか？ 文字起こしや翻訳には、有料サービスが必要だと思っている人もいるかもしれません。 でも、ちょっと待ってください。 実はGoogleが提供している「Google AI Studio（グーグルAIスタジオ）…"
-        },
-        {
-          "title": "毎月お金を払って文字起こししている人へ。YouTubeのURLだけで、ここまで無料でできるとは知らなかった。",
-          "url": "https://note.com/crisp_auk8183/n/n426599d41b9e",
-          "publishedAt": "2026-11-15T10:20:59+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/336480461/rectangle_large_type_2_94b3e4d07bda309ca8544b20fe09e949.jpg?width=800",
-          "summary": "「YouTubeの動画を文字にしたい」 「海外の動画を日本語で理解したい」 「1時間の動画を全部見る時間がない」 そんな理由で、有料の文字起こしサービスや翻訳ツールを使っていませんか？ 実は、Googleが公開している無料で試せるAIツールを使えば、YouTubeのURLを貼るだけで、文字起こしや翻訳、要約までできるんです。 私も実際に試してみて驚きました。…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-06T19:17:03.374824+00:00",
+      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-06T19:17:03.374824+00:00",
+      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-06T19:17:03.374824+00:00",
+      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
       "articles": [
         {
           "title": "【2026年版】個人事業主は国民健康保険料を安くできる？知らないと損する軽減・減免制度",
