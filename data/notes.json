@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T19:48:31.788646+00:00",
+  "checkedAt": "2026-12-08T19:24:58.613213+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIを使い倒す人",
-      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
+      "fetchedAt": "2026-12-08T19:24:58.613213+00:00",
       "articles": [
+        {
+          "title": "AIで記憶力を鍛える",
+          "url": "https://note.com/crisp_auk8183/n/n21ba6d7d22fe",
+          "publishedAt": "2026-12-07T22:16:07+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/346356907/rectangle_large_type_2_5bd9bb644c52280335af215ccddb12fe.jpg?width=800",
+          "summary": "AIは、答えを教えてもらうためだけのものではありません。 実は、自分の頭で考える力や、学んだことを思い出す練習にも活用できます。 AIに答えではなく、質問を求める 本を読んだり、仕事で新しいことを学んだりしても、時間が経つと忘れてしまいます。 そこでおすすめしたいのが、AIを自分専属の出題者にする方法です。 学んだ内容をAIに伝えて、次々と質問してもらいます…"
+        },
         {
           "title": "ChatGPTは「質問の仕方」を変えるだけでもっと便利になる",
           "url": "https://note.com/crisp_auk8183/n/n7060dcaaaf87",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-16T22:08:28+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/337055267/rectangle_large_type_2_e10b223c9ace805c315a518b42814c16.jpg?width=800",
           "summary": "YouTubeのURLを貼るだけで、動画を文字起こしできる。 海外の動画も日本語に翻訳できる。 Google AI Studio（グーグルAIスタジオ）などを使えば、こうした作業を無料枠で試せる時代になりました。 でも、便利だからこそ知っておきたい落とし穴があります。 それは「AIが出した文章は、必ずしも動画の内容と一致しない」ということです。 今回は、無料…"
-        },
-        {
-          "title": "有料の文字起こし、まだ必要？YouTubeのURLだけで翻訳までできるGoogleの無料AIが便利すぎた",
-          "url": "https://note.com/crisp_auk8183/n/nebea5cc8cf04",
-          "publishedAt": "2026-11-15T22:01:48+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/336656508/rectangle_large_type_2_cb61ff1b677fe8d150bcb96b98c444bc.jpg?width=800",
-          "summary": "「YouTubeの動画を文字にしたい」 「海外の動画を日本語で理解したい」 「長い動画を見て勉強したいけれど、時間が足りない」 こんな悩みを抱えていませんか？ 文字起こしや翻訳には、有料サービスが必要だと思っている人もいるかもしれません。 でも、ちょっと待ってください。 実はGoogleが提供している「Google AI Studio（グーグルAIスタジオ）…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
+      "fetchedAt": "2026-12-08T19:24:58.613213+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
+      "fetchedAt": "2026-12-08T19:24:58.613213+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-07T19:48:31.788646+00:00",
+      "fetchedAt": "2026-12-08T19:24:58.613213+00:00",
       "articles": [
         {
           "title": "【2026年版】個人事業主は国民健康保険料を安くできる？知らないと損する軽減・減免制度",
