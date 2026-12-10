@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T19:28:26.933840+00:00",
+  "checkedAt": "2026-12-10T19:51:09.870033+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-09T19:28:26.933840+00:00",
+      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
       "articles": [
+        {
+          "title": "【2026年12月最新】AIがついに「聞く道具」から「仕事を任せる存在」へ。知らないと損するAIニュース5選",
+          "url": "https://note.com/crisp_auk8183/n/n030d897a791b",
+          "publishedAt": "2026-12-09T22:08:59+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/347309267/rectangle_large_type_2_5c67a11d539c342b32b81433d1207fc8.jpg?width=800",
+          "summary": "AIの進化が、また一段階変わりました。 少し前までは、AIに質問して、回答をもらうだけでも十分に便利でした。 しかし、今は違います。 画像を自由に編集する。 メールを送受信する。 仕事を代わりに進める。 ソフトウェアの問題を発見する。 AIは、私たちの生活や仕事に深く入り込み始めています。 今回は、2026年12月10日時点で押さえておきたい最新AIニュース…"
+        },
         {
           "title": "なぜ、人は正しいことを言われるほど反発するのか？",
           "url": "https://note.com/crisp_auk8183/n/n834b8e3dab72",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-21T00:49:28+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/338699076/rectangle_large_type_2_63f49f210fc33134d650041616042787.jpg?width=800",
           "summary": "ChatGPTを使っているのに、毎回同じ説明をしていませんか？ 「私はこんな仕事をしています」 「前回の続きです」 「このルールで文章を作ってください」 便利なはずのAIなのに、毎回説明する時間がかかる。 実は、これを減らせる機能があります。 それがChatGPTの「プロジェクト」です。 ■ ① 普通のチャットと何が違う？ 通常のチャットでも過去の会話を続け…"
-        },
-        {
-          "title": "AIに同じ質問を3回したら答えが違った。なぜ？ChatGPTを信用する前に知っておきたいこと",
-          "url": "https://note.com/crisp_auk8183/n/nb097333833af",
-          "publishedAt": "2026-11-20T13:43:01+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/338567025/rectangle_large_type_2_3e3632dc7baeace0b8d2db226e80c956.png?width=800",
-          "summary": "ChatGPTに質問したら、自信満々に答えてくれた。 でも、もう一度同じ質問をしたら、さっきと違う答えが返ってきた。 「結局、どっちが正しいの？」 AIを使っていると、こんな疑問が出てくることがあります。 実はこれ、AIの仕組みを理解するうえで重要なポイントなんです。 ■ AIは正解を検索しているとは限らない ChatGPTのような生成AIは、文章の流れや質…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-09T19:28:26.933840+00:00",
+      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-09T19:28:26.933840+00:00",
+      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,8 +554,15 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-09T19:28:26.933840+00:00",
+      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
       "articles": [
+        {
+          "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
+          "url": "https://note.com/shinjitsu_saigen/n/nd8655ef79667",
+          "publishedAt": "2026-12-09T22:24:58+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/347313805/rectangle_large_type_2_d9e2156e3e19584f81354bb1d919418c.jpg?width=800",
+          "summary": "個人事業主になった。 開業届も提出した。 でも、ここから何をすればいいのだろう？ 確定申告、青色申告、経費、帳簿、税金、インボイス制度。 調べれば調べるほど、知らない言葉が出てくる。 私自身も個人事業主になり、登録することよりも、登録した後に何をするかが大切だと感じました。 今回は、これから個人事業主として活動する人に向けて、開業後に必要なことを初心者でも理…"
+        },
         {
           "title": "お金が貯まらない人ほど、節約する順番を間違えている",
           "url": "https://note.com/shinjitsu_saigen/n/nb05adafddf45",
@@ -723,13 +730,6 @@
           "publishedAt": "2026-11-21T00:52:00+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/338699906/rectangle_large_type_2_7c938e2046b6529f843612833fa5c976.jpg?width=800",
           "summary": "「初月無料！」 「7日間無料でお試し！」 こんな表示を見ると、とりあえず登録してみたくなりませんか？ 無料でサービスを試せること自体は、とても便利です。 しかし、気づかないうちに有料プランへ切り替わっていたらどうでしょう。 今回は、無料期間を賢く活用するために知っておきたい5つのポイントを紹介します。 ■ ① 無料期間が終わる日を確認する 最初に確認したいの…"
-        },
-        {
-          "title": "電気代の明細、使用量しか見ていない人へ。実は確認したい3つの料金",
-          "url": "https://note.com/shinjitsu_saigen/n/nb00046c423aa",
-          "publishedAt": "2026-11-20T13:45:51+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/338567991/rectangle_large_type_2_7ec6d690dabb9e0ffbf1b8cdfbb5cbc4.png?width=800",
-          "summary": "電気代が高くなった。 だから、電気を使いすぎたと思った。 でも、本当にそれだけが原因なのでしょうか？ 実は、電気料金は使用量だけで決まるわけではありません。 契約内容や料金の調整項目によっても、請求額は変わります。 今回は、電気料金の明細で確認したい3つのポイントを紹介します。 ■ ① 基本料金・最低料金 電気料金には、契約に応じた基本料金や最低料金が設定さ…"
         }
       ],
       "status": "ok"
