@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T19:51:09.870033+00:00",
+  "checkedAt": "2026-12-11T19:47:30.545873+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
+      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
       "articles": [
+        {
+          "title": "AIは「質問する相手」から「一緒に働く仲間」へ。2027年、働き方はどう変わる？",
+          "url": "https://note.com/crisp_auk8183/n/n4cf2d0d057e1",
+          "publishedAt": "2026-12-10T22:12:54+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/347801410/rectangle_large_type_2_5c5d6f3f0a2f6ca1f04a3642aea173b0.jpg?width=800",
+          "summary": "2026年12月11日｜最新AIニュース AIの進化が、また一つ大きな転換点を迎えました。 2026年12月9日、Googleは企業向けの「Geminiエージェント」を世界規模で展開すると発表しました。 これまでのAIは、質問すると答えてくれる存在でした。 しかし、これからは違います。 仕事をお願いすると、必要な情報を集め、考え、実際に作業を進めてくれる存在…"
+        },
         {
           "title": "【2026年12月最新】AIがついに「聞く道具」から「仕事を任せる存在」へ。知らないと損するAIニュース5選",
           "url": "https://note.com/crisp_auk8183/n/n030d897a791b",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-22T09:45:50+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/339302661/rectangle_large_type_2_89caabca953c89f9079f13db03c5fd5e.jpg?width=800",
           "summary": "ChatGPTを使っている人は増えました。 文章を書いてもらう。 わからないことを質問する。 メールの返信を考えてもらう。 これだけでも便利です。 でも、最近AIを使い続けていて、一つ気づいたことがあります。 それは「AIに質問する人」と「AIに仕事を任せる人」では、得られる結果が大きく変わるということです。 今回は、ChatGPTをただの質問アプリで終わら…"
-        },
-        {
-          "title": "ChatGPTを毎回ゼロから使っている人へ。実は「プロジェクト」で使い方が変わる",
-          "url": "https://note.com/crisp_auk8183/n/n2fa20af3d481",
-          "publishedAt": "2026-11-21T00:49:28+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/338699076/rectangle_large_type_2_63f49f210fc33134d650041616042787.jpg?width=800",
-          "summary": "ChatGPTを使っているのに、毎回同じ説明をしていませんか？ 「私はこんな仕事をしています」 「前回の続きです」 「このルールで文章を作ってください」 便利なはずのAIなのに、毎回説明する時間がかかる。 実は、これを減らせる機能があります。 それがChatGPTの「プロジェクト」です。 ■ ① 普通のチャットと何が違う？ 通常のチャットでも過去の会話を続け…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
+      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
+      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-10T19:51:09.870033+00:00",
+      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
       "articles": [
         {
           "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
