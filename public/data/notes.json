@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T19:47:30.545873+00:00",
+  "checkedAt": "2026-12-12T19:36:05.337569+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
+      "fetchedAt": "2026-12-12T19:36:05.337569+00:00",
       "articles": [
+        {
+          "title": "【最新AI速報】GPT-6.3 Astraが登場。AIはついに「仕事を任せる時代」へ",
+          "url": "https://note.com/crisp_auk8183/n/n7e7bb2dd40e0",
+          "publishedAt": "2026-12-12T13:11:40+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/348668244/rectangle_large_type_2_6476281ea84a44aa253a5afd84e6e180.jpg?width=800",
+          "summary": "2026年12月12日。 AIの進化が、また一つ大きな転換点を迎えました。 米国時間12月11日、OpenAIが最新の高性能AIモデル「GPT-6.3 Astra」を発表しました。 今回の進化は、単に回答が賢くなったという話ではありません。 音声や動画を直接理解し、複雑な仕事に何時間も取り組み、自ら試行錯誤する能力が強化されています。 私たちは今、AIに質問…"
+        },
         {
           "title": "AIは「質問する相手」から「一緒に働く仲間」へ。2027年、働き方はどう変わる？",
           "url": "https://note.com/crisp_auk8183/n/n4cf2d0d057e1",
@@ -174,13 +181,6 @@
           "publishedAt": "2026-11-23T06:54:41+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/339681143/rectangle_large_type_2_fba551adfdd48dfd05c0d603c4cce369.jpg?width=800",
           "summary": "ChatGPTを使っているのに、思ったほど仕事が楽にならない。 そんな経験はありませんか？ 実は、AIの性能だけではなく「何をどう聞くか」で結果は大きく変わります。 僕が大切だと思うのは、最初から完璧な答えを求めないこと。 AIへの質問は、3回に分けると使いやすくなります。 ■ ① 最初は目的を伝える 例えば、仕事のメールを作りたい場合。 「メールを書いて」…"
-        },
-        {
-          "title": "ChatGPTを毎日使っているのに、人生が変わらない人へ。使い方の決定的な違い",
-          "url": "https://note.com/crisp_auk8183/n/n44d55e7985f2",
-          "publishedAt": "2026-11-22T09:45:50+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/339302661/rectangle_large_type_2_89caabca953c89f9079f13db03c5fd5e.jpg?width=800",
-          "summary": "ChatGPTを使っている人は増えました。 文章を書いてもらう。 わからないことを質問する。 メールの返信を考えてもらう。 これだけでも便利です。 でも、最近AIを使い続けていて、一つ気づいたことがあります。 それは「AIに質問する人」と「AIに仕事を任せる人」では、得られる結果が大きく変わるということです。 今回は、ChatGPTをただの質問アプリで終わら…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
+      "fetchedAt": "2026-12-12T19:36:05.337569+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
+      "fetchedAt": "2026-12-12T19:36:05.337569+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-11T19:47:30.545873+00:00",
+      "fetchedAt": "2026-12-12T19:36:05.337569+00:00",
       "articles": [
         {
           "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
