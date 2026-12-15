@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T19:35:01.926566+00:00",
+  "checkedAt": "2026-12-15T14:07:03.075474+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-13T19:35:01.926566+00:00",
+      "fetchedAt": "2026-12-15T14:07:03.075474+00:00",
       "articles": [
+        {
+          "title": "【最新AIニュース】ChatGPTがパソコンを直接操作する時代へ。これから価値が高まる人間の能力とは？",
+          "url": "https://note.com/crisp_auk8183/n/n7460616dcccd",
+          "publishedAt": "2026-12-14T22:16:13+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/349851712/rectangle_large_type_2_9ac7b7c86f7f388b9f5233eacf1130ca.jpg?width=800",
+          "summary": "もし、パソコンに向かって「これをやって」と話すだけで、仕事が進んでいくとしたら。 あなたは、空いた時間を何に使いますか？ 2026年12月14日、OpenAIが新機能「Skydive」を発表しました。 AIに質問して答えをもらう時代から、AIが実際に行動する時代へ。 私たちとパソコンの関係が、大きく変わろうとしています。 ■ ChatGPTの新機能「Skyd…"
+        },
+        {
+          "title": "【最新AIニュース】AIがAIを開発する時代へ。2028年、私たちの働き方はどう変わるのか？",
+          "url": "https://note.com/crisp_auk8183/n/nc5a5b0cd4b79",
+          "publishedAt": "2026-12-13T22:18:30+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/349332333/rectangle_large_type_2_ddf262195851c8b4ca422675e31d4914.jpg?width=800",
+          "summary": "これまで、人間がAIを開発し、進化させてきました。 しかし今、その常識が変わり始めています。 ChatGPTと並ぶ生成AI「Claude」を開発するAnthropicが、AIの進化に関する注目すべき研究を発表しました。 それは、AI自身が次世代のAIの開発を加速させるというものです。 1. AIがAIを進化させるとは？ 「再帰的自己改善（RSI）」という考え…"
+        },
         {
           "title": "【最新AIニュース】GPT-6.3 Astra登場。AIは「質問する相手」から「仕事を任せる相手」へ。",
           "url": "https://note.com/crisp_auk8183/n/n0bb293c1e1d1",
@@ -167,20 +181,6 @@
           "publishedAt": "2026-11-25T22:10:52+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/340790181/rectangle_large_type_2_903f3dc2433b01778499b86a127c0603.jpg?width=800",
           "summary": "同じAIを使っているのに、なぜ収益に差が生まれるのでしょうか。 その違いは、AIの使い方以前にあるのかもしれません。 ■ 商品ではなく、悩みから考える 例えば、AIで献立表を作って販売するとします。 購入者が欲しいのは、きれいな献立表ではなく、毎日の献立を考える面倒から解放されることです。 人は商品そのものだけでなく、その商品によって得られる変化にもお金を払…"
-        },
-        {
-          "title": "ChatGPTに答えを聞くだけの人は、AIの本当の便利さに気づいていない。",
-          "url": "https://note.com/crisp_auk8183/n/n9584d19f28fe",
-          "publishedAt": "2026-11-24T22:07:26+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/340364794/rectangle_large_type_2_7d6e4c104475917270eee3a2f3b78c94.jpg?width=800",
-          "summary": "ChatGPTを使っているのに、なかなか仕事が楽にならない。 そんな人は、AIへの質問の仕方を少し変えてみてほしい。 僕がAIを使う中で大切だと感じているのは、答えを教えてもらうことだけではなく、自分の考えを深めるために使うことです。 ■ ① 答えではなく、質問を作らせる 例えば、副業を始めたいとき。 「おすすめの副業を教えて」 と聞くだけでは、一般的な回答…"
-        },
-        {
-          "title": "ChatGPTの答えがイマイチなのは、AIの性能ではなく「聞き方」かもしれない。",
-          "url": "https://note.com/crisp_auk8183/n/n88d0b8bd06f3",
-          "publishedAt": "2026-11-23T22:14:03+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/339940955/rectangle_large_type_2_b30c781f9212807b73fd38fa9a2fceb3.jpg?width=800",
-          "summary": "ChatGPTを使っていて、こんな経験はありませんか？ 「なんか思っていた答えと違う」 「もっと具体的に教えてほしい」 「結局、自分で調べ直している」 AIは便利です。でも、質問の仕方によって、返ってくる答えは大きく変わります。 私がAIを使ううえで大切だと感じているのは、すごい命令文を暗記することではありません。 「自分が何をしてほしいのか」を伝えることで…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-13T19:35:01.926566+00:00",
+      "fetchedAt": "2026-12-15T14:07:03.075474+00:00",
       "articles": [
         {
           "title": "気を使いすぎる人へ。人に優しくしながら、自分をすり減らさない心理学",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-13T19:35:01.926566+00:00",
+      "fetchedAt": "2026-12-15T14:07:03.075474+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-13T19:35:01.926566+00:00",
+      "fetchedAt": "2026-12-15T14:07:03.075474+00:00",
       "articles": [
         {
           "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
