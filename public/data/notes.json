@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T21:27:33.400625+00:00",
+  "checkedAt": "2026-12-20T21:44:32.280600+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-19T21:27:33.400625+00:00",
+      "fetchedAt": "2026-12-20T21:44:32.280600+00:00",
       "articles": [
+        {
+          "title": "追い込まれたときに人間の本質が現れる。心理学から学ぶ「折れない心」の育て方",
+          "url": "https://note.com/crisp_auk8183/n/n1447c5470fca",
+          "publishedAt": "2026-12-20T11:11:35+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/352804107/rectangle_large_type_2_1c34968cf36179910058687b64cd0934.jpg?width=800",
+          "summary": "順調なときに前向きでいることは、それほど難しくない。 結果が出ているとき。 周囲から認められているとき。 自分の成長を実感できているとき。 本当に難しいのは、努力しても報われず、自分の立場さえ危うくなったときだ。 そんな状況で、自分はどのように考え、どのように行動するのか。 今回は、逆境に直面したときの人間の心理と、精神的な強さの育て方について考えていきたい…"
+        },
+        {
+          "title": "努力しているのに結果が出ない人へ。脳科学と心理学から学ぶ「勝てる努力」の仕組み",
+          "url": "https://note.com/crisp_auk8183/n/n3006ba4019eb",
+          "publishedAt": "2026-12-20T11:05:22+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/352801299/rectangle_large_type_2_11564841c27b993affd06f186c430f4a.jpg?width=800",
+          "summary": "毎日勉強している。 人よりも時間を使っている。 自分なりに本気で取り組んでいる。 それなのに、結果が出ない。 一方で、自分より努力していないように見える人が、次々と成果を出していく。 この違いは一体何なのだろうか。 才能なのか。センスなのか。それとも運なのか。 実は、努力の量だけではなく、努力の方向と方法に大きな違いがあるのかもしれない。 今回は、心理学や学…"
+        },
         {
           "title": "【最新AIニュース】ChatGPTがパソコンを直接操作する時代へ。これから価値が高まる人間の能力とは？",
           "url": "https://note.com/crisp_auk8183/n/n7460616dcccd",
@@ -167,20 +181,6 @@
           "publishedAt": "2026-11-26T13:07:24+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/341114096/rectangle_large_type_2_a01dda46bcacc29b866dbaeab3eb8b34.png?width=800",
           "summary": "「未経験から初月30万円」 「誰でも簡単に月収100万円」 「AIを使えば、スキルがなくても稼げる」 SNSを開けば、こういった言葉が目に入ってくる。 正直、僕も何度も魅力を感じた。 できることなら早く稼ぎたいし、お金のことで悩む時間も減らしたい。自分の好きなことに時間を使い、将来の選択肢を増やしたい。 だからこそ、何か画期的な方法を見つければ、一気に人生を…"
-        },
-        {
-          "title": "AIを使い続けて気づいた、稼げる人と稼げない人の違い",
-          "url": "https://note.com/crisp_auk8183/n/n7f82b6e1835d",
-          "publishedAt": "2026-11-26T13:01:19+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/341111471/rectangle_large_type_2_d7f929d50d0c4abd82f61fe6cb9a1d92.jpg?width=800",
-          "summary": "最近、毎日のようにAIを使っている。 記事を書いたり、画像を作ったり、商品を考えたり、仕事の効率化を試したり。 使えば使うほど、できることが増えていく。 でも、その中で一つ気づいたことがある。 ■ 作れることと、売れることは違う AIを使えば、今まで自分では作れなかったものが作れる。 LINEスタンプも、記事も、デジタル商品もそうだ。 最初は、これだけ作れる…"
-        },
-        {
-          "title": "AIで稼げる人と稼げない人の決定的な違い",
-          "url": "https://note.com/crisp_auk8183/n/nf146ac702ca2",
-          "publishedAt": "2026-11-25T22:10:52+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/340790181/rectangle_large_type_2_903f3dc2433b01778499b86a127c0603.jpg?width=800",
-          "summary": "同じAIを使っているのに、なぜ収益に差が生まれるのでしょうか。 その違いは、AIの使い方以前にあるのかもしれません。 ■ 商品ではなく、悩みから考える 例えば、AIで献立表を作って販売するとします。 購入者が欲しいのは、きれいな献立表ではなく、毎日の献立を考える面倒から解放されることです。 人は商品そのものだけでなく、その商品によって得られる変化にもお金を払…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-19T21:27:33.400625+00:00",
+      "fetchedAt": "2026-12-20T21:44:32.280600+00:00",
       "articles": [
         {
           "title": "努力しているのに、結果が出ない。",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-19T21:27:33.400625+00:00",
+      "fetchedAt": "2026-12-20T21:44:32.280600+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-19T21:27:33.400625+00:00",
+      "fetchedAt": "2026-12-20T21:44:32.280600+00:00",
       "articles": [
         {
           "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
