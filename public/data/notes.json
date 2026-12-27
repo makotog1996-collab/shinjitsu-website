@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T22:00:14.711920+00:00",
+  "checkedAt": "2026-12-27T22:25:59.562692+00:00",
   "notes": [
     {
       "url": "https://note.com/crisp_auk8183",
       "displayName": "真実｜AIと人間の仕組み",
-      "fetchedAt": "2026-12-26T22:00:14.711920+00:00",
+      "fetchedAt": "2026-12-27T22:25:59.562692+00:00",
       "articles": [
+        {
+          "title": "【最新脳科学】大人になっても脳は変われる。MITが発見した新しい学習の仕組み",
+          "url": "https://note.com/crisp_auk8183/n/nd84fb3a1722a",
+          "publishedAt": "2026-12-27T06:37:38+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/356578346/rectangle_large_type_2_138c9a1a4374abb5f747efcae6df0ac3.jpg?width=800",
+          "summary": "「今から新しいことを始めても遅い」 「何度練習しても上達しない」 そんなふうに感じたことはありませんか？ 2026年12月23日、マサチューセッツ工科大学（MIT）の研究チームが、脳の学習メカニズムに関する興味深い研究結果を発表しました。 ■ 脳は想像以上に素早く変化する？ 私たちが何かを学ぶとき、脳内では神経細胞同士のつながりが変化します。 これを「シナプ…"
+        },
+        {
+          "title": "【最新AIニュース】ChatGPTが目と耳を持つ時代へ。AIとの会話が変わる新機能とは？",
+          "url": "https://note.com/crisp_auk8183/n/nfe07287fa339",
+          "publishedAt": "2026-12-27T06:36:39+00:00",
+          "image": "https://assets.st-note.com/production/uploads/images/356578077/rectangle_large_type_2_2c33154b0f93ab07304472e295c7e819.jpg?width=800",
+          "summary": "2026年12月18日、OpenAIが新しい音声モデル「GPT-Live-1.2」を発表しました。 今回の進化で注目したいのは、AIが映像を見ながら、リアルタイムで会話できることです。 AIは、私たちの生活にどのような変化をもたらすのでしょうか。 ■ AIが「見る・聞く・話す」を同時に行う 従来のAIとのやり取りでは、質問を入力したり、画像を送信したりするこ…"
+        },
         {
           "title": "追い込まれたときに人間の本質が現れる。心理学から学ぶ「折れない心」の育て方",
           "url": "https://note.com/crisp_auk8183/n/n1447c5470fca",
@@ -167,20 +181,6 @@
           "publishedAt": "2026-11-28T06:57:32+00:00",
           "image": "https://assets.st-note.com/production/uploads/images/341843339/rectangle_large_type_2_f151e25e06782c264201eba9ce056ee1.jpg?width=800",
           "summary": "AIを使えば仕事が早くなる。 でも、仕事が早くなったからといって、お金が増えるとは限らない。 最近、AIについて学ぶ中で、重要なのは「何ができるか」よりも「何をする必要がなくなるか」だと感じています。 ■ ① AIツールを集めることを目的にしない 新しいAIが登場するたびに登録する。 使い方を覚える。 また別のAIを探す。 これだけでは、知識は増えても成果は…"
-        },
-        {
-          "title": "AIで時間を取り戻す",
-          "url": "https://note.com/crisp_auk8183/n/n45d8f796f4d2",
-          "publishedAt": "2026-11-26T22:14:30+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/341215952/rectangle_large_type_2_030b44a98abaac06eaa0c3d2ab6ac430.jpg?width=800",
-          "summary": "AIを使って仕事を早く終わらせることも大切ですが、それ以上に大切なのは、同じ仕事を何度もやらなくていい仕組みを作ることだと思います。 ■ 効率化と自動化の違い 30分かかる仕事をAIで10分にするのが効率化。 その10分の仕事を、毎回自分がやらなくても進むようにするのが自動化です。 この違いは、長期的に考えると非常に大きいです。 ■ 毎日繰り返していることを…"
-        },
-        {
-          "title": "最短で稼ごうとしていた僕が、遠回りこそ最短かもしれないと思った話",
-          "url": "https://note.com/crisp_auk8183/n/n068802b2ef97",
-          "publishedAt": "2026-11-26T13:07:24+00:00",
-          "image": "https://assets.st-note.com/production/uploads/images/341114096/rectangle_large_type_2_a01dda46bcacc29b866dbaeab3eb8b34.png?width=800",
-          "summary": "「未経験から初月30万円」 「誰でも簡単に月収100万円」 「AIを使えば、スキルがなくても稼げる」 SNSを開けば、こういった言葉が目に入ってくる。 正直、僕も何度も魅力を感じた。 できることなら早く稼ぎたいし、お金のことで悩む時間も減らしたい。自分の好きなことに時間を使い、将来の選択肢を増やしたい。 だからこそ、何か画期的な方法を見つければ、一気に人生を…"
         }
       ],
       "status": "ok"
@@ -188,7 +188,7 @@
     {
       "url": "https://note.com/rosy_snake7477",
       "displayName": "真実｜人を動かす心理学",
-      "fetchedAt": "2026-12-26T22:00:14.711920+00:00",
+      "fetchedAt": "2026-12-27T22:25:59.562692+00:00",
       "articles": [
         {
           "title": "努力しているのに、結果が出ない。",
@@ -371,7 +371,7 @@
     {
       "url": "https://note.com/brave_violet386",
       "displayName": "真実｜MIGAKU・30代からの男磨き",
-      "fetchedAt": "2026-12-26T22:00:14.711920+00:00",
+      "fetchedAt": "2026-12-27T22:25:59.562692+00:00",
       "articles": [
         {
           "title": "カロリー0は筋肉にいいのか？ゼロカロリーなら太らないというのは本当？",
@@ -554,7 +554,7 @@
     {
       "url": "https://note.com/shinjitsu_saigen",
       "displayName": "真実｜暮らしの困りごとと時短",
-      "fetchedAt": "2026-12-26T22:00:14.711920+00:00",
+      "fetchedAt": "2026-12-27T22:25:59.562692+00:00",
       "articles": [
         {
           "title": "【2026年完全版】個人事業主になったら何をする？開業後にやるべきことを初心者向けに徹底解説",
